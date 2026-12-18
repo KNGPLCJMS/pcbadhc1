@@ -1,6 +1,7 @@
  # AOC PCB
  > Simple Data Card
- 
+ <img width="782" height="607" alt="Screenshot 2026-12-17 at 6 43 34 PM" src="https://github.com/user-attachments/assets/8874c307-94db-4a8b-9acf-ecf154d0b3ab" />
+<img width="650" height="530" alt="Screenshot 2026-12-17 at 6 43 24 PM" src="https://github.com/user-attachments/assets/60cc7fae-c895-480a-8e2b-6e613169cfe1" />
  ## BOM
 
 Designator	Footprint	Quantity	Value	LCSC Part #
